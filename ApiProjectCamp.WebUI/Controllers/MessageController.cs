@@ -128,7 +128,7 @@ namespace ApiProjectCamp.WebUI.Controllers
         public async Task<IActionResult> SendMessage(CreateMessageDto createMessageDto)
         {
             var client = new HttpClient();
-            var apiKey = "OpenAI:ApiKey";
+            var apiKey = "HuggingFace: Token";
             client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", apiKey);
 
 
