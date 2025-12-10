@@ -1,0 +1,38 @@
+﻿@model CreateChefDto
+@{
+    ViewData["Title"] = "CreateChef";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<section class="section">
+    <div class="section-body">
+        <div class="row">
+            <div class="col-12 col-md-12 col-lg-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h4>Yeni Şef Yaratma Səhifəsi</h4>
+                    </div>
+                    <div class="card-body">
+                        <form asp-action="CreateChef" asp-controller="Chef" method="post" enctype="multipart/form-data">
+                            <label>Şefin Adı</label>
+                            <input type="text" asp-for="NameSurname" class="form-control" />
+                            <br />
+                            <label>Başlıq</label>
+                            <input type="text" asp-for="Title" class="form-control" />
+                            <br />
+                            <label>Şefin Açıqlaması</label>
+                            <input type="text" asp-for="Description" class="form-control" />
+                            <br />
+                            <label>Şefin Foto Url</label>
+                            <input type="file" asp-for="Photo" class="form-control" accept="image/*" />
+                            <br />
+                            <button type="submit" class="btn btn-primary">Yarat</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+

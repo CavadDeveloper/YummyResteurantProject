@@ -1,0 +1,67 @@
+﻿@model List<ResultReservationDto>
+@{
+    ViewData["Title"] = "ReservationList";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+    int count = 0;
+}
+<section class="section">
+    <div class="section-body">
+        <div class="row">
+            <div class="col-12 col-md-12 col-lg-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h4>Rezervasiya Səhifələri</h4>
+                    </div>
+                    <div class="card-body">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">#</th>
+                                    <th scope="col">Müştəri Adı</th>
+                                    <th scope="col">Rezervasiya Tarixi</th>
+                                    <th scope="col">Rezervasiya Saatı</th>
+                                    <th scope="col">Adam Sayısı</th>
+                                    <th scope="col">Rezervasiya Statusu</th>
+                                    <th scope="col">Sil</th>
+                                    <th scope="col">Güncəllə</th>
+                                    <th scope="col">Qəbul Et</th>
+                                    <th scope="col">Ləğv Et</th>
+                                    <th scope="col">Gözlət</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model)
+                                {
+                                    count++;
+                                    <tr>
+                                        <th scope="row">@count</th>
+                                        <td>@item.NameSurname</td>
+                                        <td>@item.ReservationDate</td>
+                                        <td>@item.ReservationTime</td>
+                                        <td>@item.CountOfPeople</td>
+                                        <td>@item.ReservationStatus</td>
+                                        <td><a href="/Reservation/DeleteReservation/@item.ReservationId" class="btn btn-danger">Sil</a></td>
+                                        <td><a href="/Reservation/UpdateReservation/@item.ReservationId" class="btn btn-success">Güncəllə</a></td>
+                                        <td><a href="/Reservation/AcceptReservation/@item.ReservationId" class="btn btn-info">Qəbul Et</a></td>
+                                        <td><a href="/Reservation/CancelReservation/@item.ReservationId" class="btn btn-dark">Ləğv Et</a></td>
+                                        <td><a href="/Reservation/WaitReservation/@item.ReservationId" class="btn btn-warning">Gözlət</a></td>
+
+
+                                    </tr>
+
+                                }
+
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+

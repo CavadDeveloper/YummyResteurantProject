@@ -1,0 +1,101 @@
+﻿@model CreateReservationDto
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+
+
+@await Component.InvokeAsync("_HeadDefaultComponentPartial")
+<body class="index-page">
+
+    @await Component.InvokeAsync("_NavbarDefaultComponentPartial")
+
+  
+
+  <main class="main">
+
+        @await Component.InvokeAsync("_FeatureDefaultComponentPartial")
+
+        @await Component.InvokeAsync("_AboutDefaultComponentPartial")
+
+        @await Component.InvokeAsync("_ServiceDefaultComponentPartial")
+
+        @await Component.InvokeAsync("_HomePageStatisticsComponentPartial")
+
+        @await Component.InvokeAsync("_DefaultMenuViewComponentPartial")
+
+        @await Component.InvokeAsync("_TestiMonialDefaultComponentPartial")
+
+        @await Component.InvokeAsync("_EventDefaultComponentPartial")
+
+        @await Component.InvokeAsync("_ChefDefaultComponentPartial")
+
+        <section id="book-a-table" class="book-a-table section">
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Rezervasiya Paneli</h2>
+                <p><span> Sizləri Restoranımızda Görmək Üçün</span> <span class="description-title">Səbirsizlənirik!<br></span></p>
+            </div>
+
+            <div class="container">
+
+                <div class="row g-0" data-aos="fade-up" data-aos-delay="100">
+
+                    <div class="col-lg-4 reservation-img" style="background-image: url(assets/img/reservation.jpg);"></div>
+
+                    <div class="col-lg-8 d-flex align-items-center reservation-form-bg" data-aos="fade-up" data-aos-delay="200">
+                        <form method="post" role="form">
+                            <div class="row gy-4">
+                                <div class="col-lg-4 col-md-6">
+                                    <input type="text" asp-for="NameSurname" class="form-control" id="name" placeholder="Adınız Soyadınız" required="">
+                                </div>
+                                <div class="col-lg-4 col-md-6">
+                                    <input type="email" class="form-control" asp-for="Email" id="email" placeholder="Gmailiniz" required="">
+                                </div>
+                                <div class="col-lg-4 col-md-6">
+                                    <input type="text" class="form-control" asp-for="PhoneNumber" id="phone" placeholder="Əlaqə Nömrəniz" required="">
+                                </div>
+                                <div class="col-lg-4 col-md-6">
+                                    <input type="date" asp-for="ReservationDate" class="form-control" id="date" placeholder="Rezervasiya Tarixi" required="">
+                                </div>
+                                <div class="col-lg-4 col-md-6">
+                                    <input type="time" class="form-control" asp-for="ReservationTime" id="time" placeholder="Rezervasiya Saatı" required="">
+                                </div>
+                                <div class="col-lg-4 col-md-6">
+                                    <input type="number" class="form-control" asp-for="CountOfPeople" id="people" placeholder="İnsan Sayı" required="">
+                                </div>
+                            </div>
+
+                            <div class="form-group mt-3">
+                                <textarea class="form-control" asp-for="Message" rows="5" placeholder="Əlavə İstədikləriniz"></textarea>
+                            </div>
+
+                            <div class="text-center mt-3">
+                                <div class="loading">Loading</div>
+                                <div class="error-message"></div>
+                                <div class="sent-message">Rezervasiya İstəyiniz Qeydə Alındı.Ən Qısa Vaxtda Sizin Gmailinizə Və Ya Telefon Nömrənizlə Əlaqə Saxlanacaq.Ən Qısa Vaxtda Görüşmək Arzusuyla!</div>
+                                <button type="submit">Rezervasiya Edin</button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        @await Component.InvokeAsync("_DefaultGalleryComponentPartial")
+
+        @await Component.InvokeAsync("_DefaultContactComponentPartial")
+<!-- /Contact Section -->
+
+  </main>
+    @await Component.InvokeAsync("_FooterDefaultComponentPartial")
+
+ 
+
+</body>
+
+</html>
+

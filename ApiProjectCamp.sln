@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ApiProjectCamp.WebApi", "ApiProjectCamp.WebApi\ApiProjectCamp.WebApi.csproj", "{68F03775-8310-4EB2-96DD-FEE2214C5467}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiProjectCamp.WebUI", "ApiProjectCamp.WebUI\ApiProjectCamp.WebUI.csproj", "{E57A0BBE-5EFC-4CEC-A5D1-93C1B9982E71}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68F03775-8310-4EB2-96DD-FEE2214C5467}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68F03775-8310-4EB2-96DD-FEE2214C5467}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68F03775-8310-4EB2-96DD-FEE2214C5467}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68F03775-8310-4EB2-96DD-FEE2214C5467}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E57A0BBE-5EFC-4CEC-A5D1-93C1B9982E71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E57A0BBE-5EFC-4CEC-A5D1-93C1B9982E71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E57A0BBE-5EFC-4CEC-A5D1-93C1B9982E71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E57A0BBE-5EFC-4CEC-A5D1-93C1B9982E71}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6C450400-F6E4-4541-9770-A497BA8014D3}
+	EndGlobalSection
+EndGlobal

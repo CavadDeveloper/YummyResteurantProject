@@ -1,0 +1,36 @@
+﻿@model GetMessageByIdDto
+@{
+    ViewData["Title"] = "AnswerMessageWithOpenAI";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+    
+}
+
+
+<section class="section">
+    <div class="section-body">
+        <div class="row">
+            <div class="col-12 col-md-12 col-lg-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h4>OpenAI ilə Avtomatik Mesaj Cavablama Səhifəsi</h4>
+                    </div>
+                    <div class="card-body">
+                        <form method="post">
+                            <input type="hidden" asp-for="MessageId" />
+                            <label>Müştəri Mesajı</label>
+                            <textarea class="form-control" asp-for="MessageDetails" style="height:200px !important;"></textarea>
+                            <br />
+
+                            <label>OpenAI Avtomatik Cavab</label>
+                            <textarea class="form-control" style="height:200px !important;">@ViewBag.answerAI</textarea>
+                            <br />
+                           <button class="btn btn-primary">Cavabı Mail Olaraq Göndər</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+

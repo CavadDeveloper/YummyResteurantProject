@@ -1,0 +1,6 @@
+@ApiProjectCamp.WebApi_HostAddress = http://localhost:5013
+
+GET {{ApiProjectCamp.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
